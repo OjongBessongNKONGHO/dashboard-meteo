@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main class="app">
+  <header class="header">
+    <div>
+      <p class="eyebrow">Open-Meteo Dashboard</p>
+      <h1>Weather Dashboard</h1>
+      <p class="subtitle">
+        Search for a city, select a country, and view weather data.
+      </p>
+    </div>
+  </header>
+
+  <section class="search-panel">
+    <div class="field">
+      <label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="">Select a country</option>
+        <option value="FR">France</option>
+        <option value="BE">Belgium</option>
+        <option value="CH">Switzerland</option>
+        <option value="CA">Canada</option>
+      </select>
+    </div>
+
+    <div class="field field-large">
+      <label for="city">City</label>
+      <input
+              type="text"
+              id="city"
+              name="city"
+              placeholder="e.g. Paris, London, New York..."
+      />
+    </div>
+
+    <button class="search-button" type="button">
+      Search
+    </button>
+  </section>
+
+  <section class="results-layout">
+    <aside class="city-results card">
+      <h2>Results</h2>
+
+      <div class="city-list">
+        <button class="city-item active" type="button">
+            <span>
+              <strong>Paris</strong>
+              <small>Île-de-France, France</small>
+            </span>
+          <span class="coords">48.85, 2.35</span>
+        </button>
+
+        <button class="city-item" type="button">
+            <span>
+              <strong>Lyon</strong>
+              <small>Auvergne-Rhône-Alpes, France</small>
+            </span>
+          <span class="coords">45.76, 4.84</span>
+        </button>
+      </div>
+    </aside>
+
+    <section class="weather-content">
+      <article class="current-weather card">
+        <div>
+          <p class="eyebrow">Current Weather</p>
+          <h2>Paris</h2>
+          <p class="location">Île-de-France, France</p>
+        </div>
+
+        <div class="temperature">
+          <span>18°</span>
+          <small>Partly cloudy</small>
+        </div>
+
+        <div class="weather-stats">
+          <div>
+            <span>Wind</span>
+            <strong>12 km/h</strong>
+          </div>
+          <div>
+            <span>Humidity</span>
+            <strong>64%</strong>
+          </div>
+          <div>
+            <span>Weather code</span>
+            <strong>3</strong>
+          </div>
+        </div>
+      </article>
+
+      <section class="forecast">
+        <h2>5-Day Forecast</h2>
+
+        <div class="forecast-grid">
+          <article class="forecast-card card">
+            <p>Monday</p>
+            <strong>21° / 14°</strong>
+            <span>Rain: 1.2 mm</span>
+          </article>
+
+          <article class="forecast-card card">
+            <p>Tuesday</p>
+            <strong>19° / 13°</strong>
+            <span>Rain: 0 mm</span>
+          </article>
+
+          <article class="forecast-card card">
+            <p>Wednesday</p>
+            <strong>23° / 15°</strong>
+            <span>Rain: 0.4 mm</span>
+          </article>
+
+          <article class="forecast-card card">
+            <p>Thursday</p>
+            <strong>20° / 12°</strong>
+            <span>Rain: 2.1 mm</span>
+          </article>
+
+          <article class="forecast-card card">
+            <p>Friday</p>
+            <strong>24° / 16°</strong>
+            <span>Rain: 0 mm</span>
+          </article>
+        </div>
+      </section>
+    </section>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
